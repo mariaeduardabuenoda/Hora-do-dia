@@ -1,2 +1,2 @@
 # Hora-do-dia
-Este programa mostra o horário atual e uma imagem referente ao mesmo.
+⏰ Programa que obtém o horário atual do sistema e exibe uma imagem correspondente ao período do dia 🌅🌞🌙.
